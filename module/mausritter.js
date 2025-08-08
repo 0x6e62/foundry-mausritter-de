@@ -43,13 +43,13 @@ Hooks.once('init', async function () {
   CONFIG.MAUSRITTER = {}
 
   CONFIG.MAUSRITTER.tables = {
-    tables: "Tables",
-    birthsign: "Birthsign",
-    physicalDetail: "Physical detail",
-    coatPattern: "Mousy Coat Pattern",
-    coatColor: "Mousy Coat Color",
-    firstName: "Mousy Names - Birthname",
-    lastName: "Mousy Names - Matriname"
+    tables: "Tabellen",
+    birthsign: "Geburtszeichen",
+    physicalDetail: "Körperliches Merkmal",
+    coatPattern: "Fellmuster",
+    coatColor: "Fellfarbe",
+    firstName: "Mausige Namen - Geburtsname",
+    lastName: "Mausige Namen - Matronym"
   }
   
   // Register sheet application classes
